@@ -25,6 +25,4 @@ Thanks!
 Source code is available on GitHub at https://github.com/NBKRedSpy/QM_TabHotkeys
 
 # Change Log
-
-## 1.1.1
-* 0.9.9 compatibility.
+See [Change Log](https://github.com/NBKRedSpy/QM_TabHotkeys/blob/main/CHANGELOG.md) .
